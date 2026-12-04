@@ -119,7 +119,7 @@ On **Spark 1**:
 
 ```bash
 # 1. Get the script
-git clone <your-repo-url> zero-cool-mini
+git clone https://github.com/bidhata/zero-cool-mini-2-DGX-Spark zero-cool-mini
 cd zero-cool-mini
 chmod +x deploy-zero-cool-mini.sh
 
