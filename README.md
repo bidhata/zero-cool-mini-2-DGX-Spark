@@ -238,7 +238,7 @@ repository is gated, request access before deploying.
 ### Step 5 — Get the project
 
 ```bash
-git clone <your-repo-url> zero-cool-mini
+git clone https://github.com/bidhata/zero-cool-mini-2-DGX-Spark zero-cool-mini
 cd zero-cool-mini
 chmod +x deploy-zero-cool-mini.sh
 ```
